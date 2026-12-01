@@ -17,3 +17,22 @@ playwright-automation/
 ├── playwright.config.js     # Configurações globais do Playwright
 ├── package.json             # Dependências e scripts
 └── .gitignore               # Arquivos ignorados pelo Git
+
+Cenário Automatizado
+Teste de login com sucesso (tests/example.spec.js)
+
+Acessa https://www.saucedemo.com
+
+Preenche o usuário ([data-test="username"]) com standard_user
+
+Preenche a senha ([data-test="password"]) com secret_sauce
+
+Clica no botão de login ([id="login-button"])
+
+Valida o título da página (Swag Labs)
+
+git clone [https://github.com/monteiro1922/playwritght_autmomation.git](https://github.com/monteiro1922/playwritght_autmomation.git)
+cd playwritght_autmomation
+npm install
+npx playwright install
+npx playwright test
